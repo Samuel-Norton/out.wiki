@@ -21,6 +21,3 @@ One account can be used on up to 3 devices at the same time.
 **Expenses**
 Minimum price: $2.99/month.
 Registration and friends invitations will get free time.
-
-
-[Report Bugs](https://github.com/Samuel-Norton/privacypolicy/issues)
